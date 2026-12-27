@@ -1,0 +1,32 @@
+{
+  "id": "/NEETCRACK-AI/",
+  "name": "NEETCrack AI \u2014 Class 11 & 12 PCB Companion",
+  "short_name": "NEETCrack AI",
+  "description": "NTA-pattern NEET UG Mock Tests (+4/-1), 75 NCERT & PYQ MCQs, Syllabus Tracker, Flashcards, Leaderboard & Dr. MediBot AI Mentor in English, Hindi, and Gujarati.",
+  "start_url": "/NEETCRACK-AI/",
+  "scope": "/NEETCRACK-AI/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0d9488",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
